@@ -1,0 +1,30 @@
+{
+  "pesos": "/content/runs_local/run_v2/weights/best.pt",
+  "global": {
+    "mAP50": 84.17,
+    "mAP50_95": 77.13,
+    "Precision": 85.37,
+    "Recall": 78.11,
+    "F1-Score": 81.58
+  },
+  "por_clase": [
+    {
+      "class_id": 0,
+      "clase": "Enfermas",
+      "precision": 86.25,
+      "recall": 82.17,
+      "f1": 84.16,
+      "mAP50": 88.81,
+      "mAP50_95": 82.18
+    },
+    {
+      "class_id": 1,
+      "clase": "Sanas",
+      "precision": 84.5,
+      "recall": 74.05,
+      "f1": 78.93,
+      "mAP50": 79.53,
+      "mAP50_95": 72.08
+    }
+  ]
+}

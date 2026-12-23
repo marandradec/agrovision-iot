@@ -1,0 +1,4 @@
+﻿Categoria,Accuracy (%),Recall (%),Precision (%),F1-score (%)
+Enfermas,88.18,78.29,88.6,83.13
+Sanas,76.66,75.14,79.89,77.44
+Global,69.16,76.71,84.24,80.28

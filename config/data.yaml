@@ -1,0 +1,16 @@
+# Configuración del dataset AgroVision Cacao (Roboflow - CC BY 4.0)
+# Ajusta 'path' según tu entorno (local o Google Colab/Drive)
+path: ../data
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: ['Enfermas', 'Sanas']
+
+roboflow:
+  workspace: byrons-workspace-him8c
+  project: adm_niot
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/byrons-workspace-him8c/adm_niot/dataset/1
